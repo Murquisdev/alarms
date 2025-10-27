@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alarmas</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⏰</text></svg>"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./index.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>ALARMAS</h1>
+      <section class="input-form">
+        <form role="add-alarm" action="">
+          <input
+            name="hours"
+            type="number"
+            required
+            min="0"
+            max="23"
+            placeholder="12"
+          />
+          <span>:</span>
+          <input
+            name="minutes"
+            type="number"
+            required
+            step="1"
+            min="0"
+            max="59"
+            placeholder="00"
+          />
+          <button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="48"
+              height="48"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="icon icon-tabler icons-tabler-outline icon-tabler-plus"
+            >
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M12 5l0 14" />
+              <path d="M5 12l14 0" />
+            </svg>
+          </button>
+        </form>
+      </section>
+      <section class="alarms"></section>
+    </main>
+  </body>
+</html>
