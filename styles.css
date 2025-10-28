@@ -58,10 +58,8 @@ main {
 
 .input-form {
   font-size: 4rem;
-  /* width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center; */
+  margin-bottom: 2rem;
+
   form {
     display: flex;
     gap: 1rem;
@@ -99,6 +97,112 @@ main {
   input[type="number"] {
     -moz-appearance: textfield;
   }
+  button {
+    background-color: var(--conifer-400);
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    transition: all 0.2s;
+    box-shadow: 4px 4px 2px var(--conifer-950);
+
+    &:active {
+      transform: scale(0.9);
+    }
+    &:hover,
+    &:focus {
+      outline: 2px solid var(--conifer-100);
+      outline-offset: 2px;
+      background-color: var(--midnight-400);
+      svg {
+        color: var(--conifer-800);
+      }
+    }
+
+    svg {
+      color: var(--midnight-900);
+    }
+  }
+}
+
+.alarms {
+  article {
+    border-top: 1px solid var(--conifer-400);
+    border-left: 1px solid var(--conifer-400);
+    border-right: 1px solid var(--conifer-400);
+    padding: 1rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    font-size: 2rem;
+    transition: all 0.2s;
+
+    &:hover,
+    &:focus {
+      background-color: var(--midnight-800);
+      color: var(--conifer-500);
+    }
+  }
+  article:first-of-type {
+    border-radius: 0.5rem 0.5rem 0 0;
+  }
+  article:last-of-type {
+    border-bottom: 1px solid var(--conifer-400);
+    border-radius: 0 0 0.5rem 0.5rem;
+  }
+
+  label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    /* font-size: 1.2rem; */
+
+    input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      position: relative;
+      width: 2rem;
+      height: 2rem;
+      border: 1px solid var(--conifer-400);
+      border-radius: 6px;
+      transition: all 0.25s ease;
+      cursor: pointer;
+    }
+    input[type="checkbox"]:hover {
+      border-color: var(--conifer-400);
+    }
+    input[type="checkbox"]:checked {
+      background-color: var(--conifer-400);
+      border-color: var(--conifer-400);
+    }
+    input[type="checkbox"]:checked::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 4px;
+      width: 0.5rem;
+      height: 1rem;
+      border: solid var(--midnight-900);
+      border-width: 0 3px 3px 0;
+      transform: rotate(45deg);
+      animation: checkmark 0.2s ease forwards;
+    }
+
+    @keyframes checkmark {
+      from {
+        transform: scale(0) rotate(45deg);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1) rotate(45deg);
+        opacity: 1;
+      }
+    }
+  }
+
   button {
     background-color: var(--conifer-400);
     border: none;
